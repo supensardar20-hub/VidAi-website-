@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VidAI - AI Video Generator</title>
+<style>
+*{margin:0;box-sizing:border-box}
+body{font-family:sans-serif;background:#0f0f1a;color:#e2e8f0}
+.g{background:linear-gradient(135deg,#7c3aed,#06b6d4);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:12px 5%;background:#0f0f1acc;z-index:9}
+.b{padding:10px 18px;border:0;border-radius:8px;cursor:pointer;color:#fff;font-weight:600;background:linear-gradient(135deg,#7c3aed,#06b6d4)}
+.b.o{background:none;border:2px solid #7c3aed;color:#a78bfa}
+.hero{min-height:95vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:70px 5%}
+h1{font-size:2.4rem;margin:12px 0}
+.sub{color:#94a3b8;margin-bottom:25px}
+.cards{display:flex;gap:15px;flex-wrap:wrap;justify-content:center;padding:0 5% 50px}
+.card{background:#1a1a2e;border:1px solid #7c3aed44;border-radius:14px;padding:20px;width:260px}
+.card .pr{font-size:2rem;font-weight:800;margin:8px 0}
+.card li{list-style:none;color:#94a3b8;padding:5px 0}
+#dash{display:none;padding:85px 5% 40px}
+.box{background:#1a1a2e;border-radius:14px;padding:18px;margin:12px 0}
+.bar{height:10px;background:#fff2;border-radius:8px;overflow:hidden;margin:10px 0}
+.fill{height:100%;background:linear-gradient(135deg,#7c3aed,#06b6d4)}
+.up{border:2px dashed #7c3aed77;border-radius:10px;padding:25px;text-align:center;color:#94a3b8;cursor:pointer;margin:10px 0}
+.prev{min-height:150px;background:#0007;border-radius:10px;display:flex;align-items:center;justify-content:center;color:#94a3b8}
+.mo{display:none;position:fixed;inset:0;background:#000c;z-index:99;align-items:center;justify-content:center}
+.mo.on{display:flex}
+.m{background:#1a1a2e;padding:25px;border-radius:14px;width:92%;max-width:380px}
+.m input{width:100%;padding:11px;margin:6px 0 12px;background:#fff1;border:1px solid #fff2;border-radius:8px;color:#fff}
+.pm{display:flex;gap:10px;align-items:center;padding:10px;background:#fff1;border:2px solid transparent;border-radius:8px;margin:6px 0;cursor:pointer}
+.pm.on{border-color;border-color:#7c3aed}
+.ic{width:38px;height:38px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:.6rem;font-weight:700;color:#fff}
+.t{position:fixed;bottom:15px;right:15px;background:#1a1a2e;border:1px solid #10b981;padding:10px 18px;border-radius:8px;transform:translateX(200%);transition:.3s;z-index:999}
+.t.on{transform:none}
+.hid{display:none}
+</style>
+</head>
+<body>
+<nav><b class="g">🎬 VidAI</b><span><button class="b o" onclick="show('login')">লগইন</button> <button class="b" onclick="show('signup')">ফ্রি শুরু</button></span></nav>
+<div id="home">
+<div class="hero">
+<span>🚀 AI Video Generator</span>
+<h1>ছবি  <span class="g"></span> !</h1>
+<p class="sub">       /</p>
+<button class="b" onclick="show('signup')">   </button>
+</div>
+<div class="cards">
+<div class="card"><h3></h3><div class="pr"></div><li>   </li><li> 10 </li><li> 720p</li></div>
+<div class="card" style="border-color
